@@ -12,7 +12,7 @@ public class Calculator
     {
         if (divisor == 0)
         {
-            throw new DivideByZeroException();
+            throw new DivideByZeroException("Cannot divide by zero.");
         }
 
         return dividend / divisor;
