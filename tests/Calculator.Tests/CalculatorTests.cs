@@ -23,4 +23,16 @@ public class CalculatorTests
     {
         Assert.Equal(42, _calculator.Multiply(6, 7));
     }
+
+    [Fact]
+    public void Divide_returns_the_quotient()
+    {
+        Assert.Equal(4, _calculator.Divide(20, 5));
+    }
+
+    [Fact]
+    public void Divide_throws_when_divisor_is_zero()
+    {
+        Assert.Throws<DivideByZeroException>(() => _calculator.Divide(10, 0));
+    }
 }
