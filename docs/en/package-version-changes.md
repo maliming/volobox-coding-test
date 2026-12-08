@@ -61,6 +61,7 @@
 | OpenIddict.Server.AspNetCore | 7.7.0 | 7.10.1 | #26606 |
 | OpenIddict.Validation.AspNetCore | 7.7.0 | 7.10.1 | #26606 |
 | OpenIddict.Validation.ServerIntegration | 7.7.0 | 7.10.1 | #26606 |
+| Serilog | 4.3.0 | 4.3.1 | #3 |
 | System.IdentityModel.Tokens.Jwt | 8.19.2 | 8.23.0 | #26606 |
 | System.Security.Cryptography.Xml | 10.0.10 | 10.0.14 | #26412 |
 
